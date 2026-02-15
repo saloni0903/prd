@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "PRD Verification tool",
+  "version": "1.0.1",
+  "description": "Shadow Ops: Auto-Fill & File Processor for PRD",
+  "permissions": ["sidePanel", "scripting", "activeTab"],
+  "host_permissions": ["https://docs.google.com/forms/*"],
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "action": {
+    "default_title": "PRD Verification tool"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "logo.png",
+    "48": "logo.png",
+    "128": "logo.png"
+  }
+}
